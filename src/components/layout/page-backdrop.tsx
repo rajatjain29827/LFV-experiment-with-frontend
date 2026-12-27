@@ -24,7 +24,7 @@ function BackdropCard({
           src={art.src}
           alt=""
           fill
-          sizes="(min-width: 1024px) 27vw, 200px"
+          sizes="(min-width: 1024px) 27vw, (min-width: 640px) 38vw, 46vw"
           className="object-cover"
         />
       </div>
